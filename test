@@ -1,0 +1,43 @@
+b = Instance.new("Frame", a)
+b.Size = UDim2.new(0, 200, 0, 90)
+b.Position = UDim2.new(0, 80, 0, 100)
+b.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+b.BorderSizePixel = 0
+b.Active = true
+b.Draggable = true
+
+c = Instance.new("UICorner", b)
+c.CornerRadius = UDim.new(0, 8)
+
+d = Instance.new("UIStroke", b)
+d.Thickness = 1.5
+rainbowStroke(d)
+
+e = Instance.new("TextLabel", b)
+e.Size = UDim2.new(1, 0, 0, 30)
+e.BackgroundTransparency = 1
+e.Text = "Farm Diamond | Frostware"
+e.TextLabel.TextColor3 = Color3.fromRGB(255,255,255) -- tạm để trắng (gradient sẽ thay)
+
+-- Gradient
+UIGradient.Parent = TextLabel
+UIGradient.Color = ColorSequence.new{
+    ColorSequenceKeypoint.new(0, Color3.fromRGB(0,51,204)),   -- Xanh đậm (#0033cc)
+    ColorSequenceKeypoint.new(1, Color3.fromRGB(0,170,255))   -- Xanh nhạt (#00aaff)
+}
+UIGradient.Rotation = 90 -- từ trên xuống
+e.Font = Enum.Font.GothamBold
+e.TextSize = 15
+e.TextStrokeTransparency = 0.6
+
+f = Instance.new("TextLabel", b)
+f.Size = UDim2.new(1, -20, 0, 35)
+f.Position = UDim2.new(0, 10, 0, 40)
+f.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+f.TextColor3 = Color3.new(1, 1, 1)
+f.Font = Enum.Font.GothamBold
+f.TextSize = 14
+f.BorderSizePixel = 0
+
+g = Instance.new("UICorner", f)
+g.CornerRadius = UDim.new(0, 6)
